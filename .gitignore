@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Runtime data store (auto-created on first run; contains booking data)
+agenda.json
